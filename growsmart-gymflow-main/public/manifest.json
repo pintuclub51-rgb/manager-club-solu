@@ -1,0 +1,17 @@
+{
+  "name": "SoluGrow",
+  "short_name": "SoluGrow",
+  "description": "Smart Gym Management Platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
